@@ -1,0 +1,7 @@
+files
+log
+__pycache__/
+*.pyc
+config/config.py
+.vscode/
+venv
